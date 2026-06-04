@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxora</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #0a0a0a; color: white; }
+.container { min-height: 100vh; background: linear-gradient(135deg, #0a0a0a 0%, #1a0533 50%, #0a0a0a 100%); }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 25px 60px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+.logo { font-size: 22px; font-weight: 700; background: linear-gradient(90deg, #c084fc, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+ul { display: flex; gap: 35px; list-style: none; color: rgba(255,255,255,0.6); font-size: 14px; cursor: pointer; }
+ul li:hover { color: white; }
+.hero { text-align: center; padding: 120px 60px; }
+.badge { display: inline-block; background: rgba(192,132,252,0.1); border: 1px solid rgba(192,132,252,0.3); color: #c084fc; padding: 8px 20px; border-radius: 50px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 30px; }
+h1 { font-size: 58px; font-weight: 800; line-height: 1.1; margin-bottom: 25px; max-width: 700px; margin: 0 auto 25px; }
+h1 span { background: linear-gradient(90deg, #c084fc, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+p { color: rgba(255,255,255,0.5); font-size: 18px; max-width: 500px; margin: 0 auto 50px; line-height: 1.7; }
+.buttons { display: flex; gap: 15px; justify-content: center; }
+.btn-primary { background: linear-gradient(90deg, #c084fc, #818cf8); color: white; border: none; padding: 16px 35px; border-radius: 50px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.btn-secondary { background: transparent; color: white; border: 1px solid rgba(255,255,255,0.2); padding: 16px 35px; border-radius: 50px; font-size: 15px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="container">
+  <nav>
+    <div class="logo">✦ Luxora</div>
+    <ul>
+      <li>Accueil</li>
+      <li>Services</li>
+      <li>Portfolio</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+  <div class="hero">
+    <div class="badge">Agence Premium</div>
+    <h1>Nous créons des <span>expériences</span> digitales uniques</h1>
+    <p>Design moderne, développement sur mesure et stratégie digitale pour propulser votre business.</p>
+    <div class="buttons">
+      <button class="btn-primary">Découvrir nos services</button>
+      <button class="btn-secondary">En savoir plus →</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>
